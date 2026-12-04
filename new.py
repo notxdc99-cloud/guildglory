@@ -1,5 +1,5 @@
-# app.py — Hosted Guild Joiner Web UI (Password-Only + Cinematic Dark UI)
-# Run: pip install flask requests
+# new.py — Hosted Guild Joiner Web UI (Password-Only + Cinematic Dark UI)
+# Run: pip install flask requests gunicorn
 # Set env vars: WEB_PASS (default: axcpapa), SECRET_KEY (optional), PORT (optional)
 import os
 import json
@@ -668,4 +668,4 @@ if __name__ == "__main__":
     log(f"Web UI starting on 0.0.0.0:{port}")
     log(f"Script dir: {BASE_DIR}")
     log(f"Accounts file will be read from: {ACCOUNTS_FILE}")
-    app.run(host="0.0.0.0", port=port, debug=False)s
+    app.run(host="0.0.0.0", port=port, debug=False)
